@@ -2,6 +2,15 @@
   Early bird ticket sales ends on September 30th, get your ticket soon! 😉
 </div> -->
 
+{%- comment -%} Pages of a past edition, like /2026/talks/, link to their own year. {%- endcomment -%}
+{%- assign section = page.url | split: "/" | slice: 1 | first -%}
+{%- assign year = section | plus: 0 -%}
+{%- if year > 2000 -%}
+  {%- assign edition = "/" | append: year -%}
+{%- else -%}
+  {%- assign edition = "" -%}
+{%- endif %}
+
 <header class="constrain">
   <nav class="menu top-menu">
     {% unless page.no_logo %}
@@ -13,10 +22,10 @@
     {% endunless %}
 
     <ul class="wrap">
-      <li><a href="/location">Location</a></li>
-      <li><a href="/schedule">Schedule</a></li>
-      <li><a href="/talks">Talks</a></li>
-      <li><a href="/#sponsors">Sponsors</a></li>
+      <li><a href="{{ edition }}/location">Location</a></li>
+      <li><a href="{{ edition }}/schedule">Schedule</a></li>
+      <li><a href="{{ edition }}/talks">Talks</a></li>
+      <li><a href="{{ edition }}/#sponsors">Sponsors</a></li>
     </ul>
     <!-- <div>
       <a href="https://ti.to/helvetic-ruby/2026" class="cta">Buy a ticket</a>

@@ -17,7 +17,7 @@ social_media_title: Talks | Helvetic Ruby Conference 2025
           {% for speaker in workshop.presenters %}
           <div class="stack speaker-preview center">
             <figure>
-              <img class="speaker-picture" width="200" height="200" alt="{{ speaker.name }}" src="/{{ speaker.image }}">
+              <img class="speaker-picture" width="200" height="200" alt="{{ speaker.name }}" src="/2025/{{ speaker.image }}">
             </figure>
             <h2>
               {{ speaker.name }}
@@ -45,7 +45,7 @@ social_media_title: Talks | Helvetic Ruby Conference 2025
 
         {% if workshop.sponsor %}
         <footer class="wrap">
-          <img src="/images/icons/train.svg" alt="" />
+          <img src="/2025/images/icons/train.svg" alt="" />
           <p>
             {{ workshop.sponsor }}
           </p>
@@ -63,7 +63,7 @@ social_media_title: Talks | Helvetic Ruby Conference 2025
       <section class="stack">
         <div class="stack speaker-preview center">
           <figure>
-            <img class="speaker-picture" width="200" height="200" alt="{{ speaker.name }}" src="/{{ speaker.image }}">
+            <img class="speaker-picture" width="200" height="200" alt="{{ speaker.name }}" src="/2025/{{ speaker.image }}">
           </figure>
           <h2>
             {{ speaker.name }}
@@ -84,7 +84,7 @@ social_media_title: Talks | Helvetic Ruby Conference 2025
 
         {% if speaker.sponsor %}
         <footer class="wrap">
-          <img src="/images/icons/train.svg" alt="" />
+          <img src="/2025/images/icons/train.svg" alt="" />
           <p>
             {{ speaker.sponsor }}
           </p>
