@@ -1,0 +1,58 @@
+---
+layout: page
+title: Talks | Helvetic Ruby Conference 2026
+description: Talks and speakers at the 2026 edition of the Helvetic Ruby conference.
+social_media_title: Talks | Helvetic Ruby Conference 2026
+---
+<main class="stack constrain region">
+  <h1>Talks & speakers</h1>
+
+  <div class="stack speakers-and-talks">
+    {% for speaker in site.data._2026.speakers %}
+    <article class="stack region" id="{{ speaker.id }}">
+      <section class="stack">
+        <div class="stack speaker-preview center">
+          <figure>
+            <img class="speaker-picture" width="200" height="200" alt="{{ speaker.name }}" src="/2026/{{ speaker.image }}">
+          </figure>
+          <h2>
+            {{ speaker.name }}
+          </h2>
+        </div>
+
+        <div class="stack">
+          {{ speaker.biography | markdownify }}
+        </div>
+      </section>
+
+      <section class="stack">
+        <h3>
+          {{ speaker.title }}
+        </h3>
+
+        {{ speaker.abstract | markdownify }}
+
+        {% if speaker.sponsor %}
+        <footer class="wrap">
+          <img src="/2026/images/icons/train.svg" alt="" />
+          <p>
+            {{ speaker.sponsor }}
+          </p>
+        </footer>
+        {% endif %}
+      </section>
+    </article>
+    {% endfor %}
+  </div>
+
+  <h2>Workshop (Thursday, 19th November)</h2>
+
+  <div class="stack">
+    {% for workshop in site.data._2026.workshops %}
+    <article class="stack region" id="{{ workshop.id }}">
+      <h3>{{ workshop.title }}</h3>
+      {{ workshop.abstract | markdownify }}
+    </article>
+    {% endfor %}
+  </div>
+</main>
